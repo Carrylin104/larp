@@ -20,7 +20,7 @@ developer or publisher.
 
 ---
 
-**Community Windows launcher (简体中文)** — [Setup and source](launcher-zh/) · [Download](https://github.com/Carrylin104/larp/releases/tag/launcher-zh-v0.1.0)
+**Community Windows launcher (简体中文)** — Manage runtime versions, isolated saves, graphics, and session logs. [Setup guide and screenshots](launcher-zh/) · [Windows x64 download](https://github.com/Carrylin104/larp/releases/tag/launcher-zh-v0.1.0)
 
 ## Documentation Hub
 
