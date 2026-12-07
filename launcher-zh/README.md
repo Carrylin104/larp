@@ -2,7 +2,7 @@
 
 面向已有 Windows 版 Larp 的社区启动器。可以在启动前调整画面和按键提示、切换运行库版本、管理多份剧情存档，以及查看原生帧率和启动日志。
 
-[下载 Windows x64](https://github.com/Carrylin104/larp/releases/download/launcher-zh-v0.1.0/larp-launcher-zh-v0.1.0-win-x64.zip) · [发布页与校验文件](https://github.com/Carrylin104/larp/releases/tag/launcher-zh-v0.1.0) · [Larp 上游指南](../docs/setup-and-quickstart.md)
+[项目主页](https://github.com/Carrylin104/larp-launcher) · [下载 Windows x64](https://github.com/Carrylin104/larp/releases/download/launcher-zh-v0.1.0/larp-launcher-zh-v0.1.0-win-x64.zip) · [发布页与校验文件](https://github.com/Carrylin104/larp/releases/tag/launcher-zh-v0.1.0) · [Larp 上游指南](../docs/setup-and-quickstart.md)
 
 ## 快速开始
 
