@@ -20,6 +20,8 @@ developer or publisher.
 
 ---
 
+**Community Windows launcher (简体中文)** — [Setup and source](launcher-zh/) · [Download](https://github.com/Carrylin104/larp/releases/tag/launcher-zh-v0.1.0)
+
 ## Documentation Hub
 
 | Guide | What It Covers |
